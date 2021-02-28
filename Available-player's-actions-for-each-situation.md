@@ -4,7 +4,7 @@
 
 **Not on combat**: Other states except *on combat*.
 
-**Commit**: An action is committed when it is 'confirmed', usually by pressing the button.
+**Commit**: An action is committed when it is *confirmed*, usually by pressing the button.
 
 ## 1. Not on combat + empty stack
 
